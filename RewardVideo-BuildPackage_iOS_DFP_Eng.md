@@ -23,21 +23,23 @@ Please follow the procedure below to create it.
       </sources>
     </iosPod>
 
-    <iosPod name="AdColony" version="~> 3.3.4" />
+    <iosPod name="AdColony" version="~> 3.3.5" />
 
-    <iosPod name="AppLovinSDK" version="~> 5.0.1" />
+    <iosPod name="AppLovinSDK" version="~> 5.1.1" />
 
-    <iosPod name="MaioSDK" version="~> 1.3.0" />
+    <iosPod name="MaioSDK" version="~> 1.4.0" />
 
-    <iosPod name="NendSDK_iOS" version="~> 4.0.6" />
+    <iosPod name="NendSDK_iOS" version="~> 5.0.2" />
 
-    <iosPod name="TapjoySDK" version="~> 11.12.2" />
+    <iosPod name="TapjoySDK" version="~> 12.0.0" />
 
-    <iosPod name="UnityAds" version="~> 2.2.1" />
+    <iosPod name="UnityAds" version="~> 2.3.0" />
 
     <iosPod name="VungleSDK-iOS" version="~> 6.2.0" />
 
-    <iosPod name="Geniee-iOS-SDK" version="~> 3.0.0" />
+    <iosPod name="Geniee-iOS-SDK" />
+    
+    <iosPod name="Geniee-DFP-Mediation-Adapter" />
 
   </iosPods>
 
@@ -134,9 +136,6 @@ This is to allow Tapjoy's SDK to display cached content on the device. If you do
 #### Enable Modules(C and Objective-C)
 Please set it to YES.
 
-#### The introduction with Cocoapods is over.
-* CAReward, AMoAd is not compatible with Cocoapods, so please refer to the manual introduction below for introduction.
-
 ### 4. To resolve the conflict of GoogleMobileAds
 1. Delete the `` `-framework" GoogleMobileAds "` `` from the following file in the xcode project
 
@@ -146,11 +145,14 @@ Please set it to YES.
     * Pods-Unity-iPhone.releaseforrunning.xcconfig
     * Pods-Unity-iPhone.debug.xcconfig
 
+#### The introduction with Cocoapods is over.
+* CAReward, AMoAd is not compatible with Cocoapods, so please refer to the manual introduction below for introduction.
+
 ### 5. Introduce manually (Deprecated)
+1. To implement the manual installation procedure, please refer to the manual introduction procedure of Video Rewards first and implement manual installation.
+	
+	[[RewardVideo advertisement (manual installation manual)|RewardVideo-BuildPackage_not_use_cocoapods_iOS_Eng]]
 
-[[RewardVideo advertisement (manual installation manual)|RewardVideo-BuildPackage_not_use_cocoapods_iOS_Eng]]
-
-#### The introduction of GenieeDFP Rewards mediation adapter
 1. https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/GNAdDFPRewardMediationAdapter/Framework/
 DL the GNAdDFPRewardMediationAdapter.framework from
 1. Drag and drop the GNAdDFPRewardMediationAdapter.framework to the Framework

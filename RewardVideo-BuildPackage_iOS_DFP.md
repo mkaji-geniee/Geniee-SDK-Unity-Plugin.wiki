@@ -23,23 +23,23 @@
       </sources>
     </iosPod>
 
-    <iosPod name="AdColony" version="~> 3.3.4" />
+    <iosPod name="AdColony" version="~> 3.3.5" />
 
-    <iosPod name="AppLovinSDK" version="~> 5.0.1" />
+    <iosPod name="AppLovinSDK" version="~> 5.1.1" />
 
-    <iosPod name="MaioSDK" version="~> 1.3.0" />
+    <iosPod name="MaioSDK" version="~> 1.4.0" />
 
-    <iosPod name="NendSDK_iOS" version="~> 4.0.6" />
+    <iosPod name="NendSDK_iOS" version="~> 5.0.2" />
 
-    <iosPod name="TapjoySDK" version="~> 11.12.2" />
+    <iosPod name="TapjoySDK" version="~> 12.0.0" />
 
-    <iosPod name="UnityAds" version="~> 2.2.1" />
+    <iosPod name="UnityAds" version="~> 2.3.0" />
 
     <iosPod name="VungleSDK-iOS" version="~> 6.2.0" />
 
     <iosPod name="Geniee-iOS-SDK" />
 
-    <iosPod name="Geniee-DFP-Mediation-Adapter" version="~> 3.1.0" />
+    <iosPod name="Geniee-DFP-Mediation-Adapter" />
 
   </iosPods>
 
@@ -136,10 +136,6 @@ Xcodeプロジェクトの<app name> Info.plist (Open as > Source Code)ファイ
 #### Enable Modules(C and Objective-C)
 YESに設定してください。
 
-
-#### Cocoapodsでの導入は以上になります。
-* CAReward, AMoAdはCocoapods未対応となっておりますので、導入は下記の手動で導入を参照ください。
-
 ### 4.GoogleMobileAdsの競合を解消する
 1. xcodeプロジェクトの以下ファイルから```-framework "GoogleMobileAds"```を削除する
 
@@ -149,11 +145,14 @@ YESに設定してください。
     * Pods-Unity-iPhone.releaseforrunning.xcconfig
     * Pods-Unity-iPhone.debug.xcconfig
 
+#### Cocoapodsでの導入は以上になります。
+* CAReward, AMoAdはCocoapods未対応となっておりますので、導入は下記の手動で導入を参照ください。
+
 ### 5.手動で導入する（非推奨）
+1. 手動導入手順を実施するには、まず動画リワードの手動導入手順を参照して、手動導入を実施してください。
 
-[[動画リワード広告(手動導入マニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
+	[[動画リワード広告(手動導入マニュアル)|RewardVideo-BuildPackage_not_use_cocoapods_iOS]]
 
-#### GenieeDFPリワードメディエーションアダプタの導入
 1. https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/GNAdDFPRewardMediationAdapter/Framework/
 からGNAdDFPRewardMediationAdapter.frameworkをDL
 1. GNAdDFPRewardMediationAdapter.frameworkをFrameworkにドラッグアンドドロップ

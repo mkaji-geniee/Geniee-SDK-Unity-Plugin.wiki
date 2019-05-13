@@ -16,23 +16,23 @@
 ```
 <iosPods>
 
-    <iosPod name="AdColony" version="~> 3.3.4" />
+    <iosPod name="AdColony" version="~> 3.3.5" />
 
-    <iosPod name="AppLovinSDK" version="~> 5.0.1" />
+    <iosPod name="AppLovinSDK" version="~> 5.1.1" />
 
-    <iosPod name="MaioSDK" version="~> 1.3.0" />
+    <iosPod name="MaioSDK" version="~> 1.4.0" />
 
-    <iosPod name="NendSDK_iOS" version="~> 4.0.6" />
+    <iosPod name="NendSDK_iOS" version="~> 5.0.2" />
 
-    <iosPod name="TapjoySDK" version="~> 11.12.2" />
+    <iosPod name="TapjoySDK" version="~> 12.0.0" />
 
-    <iosPod name="UnityAds" version="~> 2.2.1" />
+    <iosPod name="UnityAds" version="~> 2.3.0" />
 
     <iosPod name="VungleSDK-iOS" version="~> 6.2.0" />
 
     <iosPod name="Geniee-iOS-SDK" />
-
-  </iosPods>
+    
+</iosPods>
 
 ```
 4. Bundle Identifierなどを編集していない場合は、 `Player Settings` を押し、必要な設定項目を編集してください。

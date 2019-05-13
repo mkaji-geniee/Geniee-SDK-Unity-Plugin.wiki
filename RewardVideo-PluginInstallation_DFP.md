@@ -18,7 +18,20 @@ UnityへのGeniee 動画リワードDFP広告 SDK Unity Plugin導入手順を説
 1. すべてのファイルのチェックボックスがオンになっていることを確認して、`Import` をクリックします。
 
 ## 2. GNSAdSDKDfpUnityPlugin-X.X.XをUnityプロジェクトへインポート
-[[DFP動画リワードメディエーション広告SDK Unity Pluginのインポート|RewardVideo-PluginImport_DFP]]
+1. Pluginを組み込むUnityプロジェクトを開きます。
+1. メニューバーの Assets -> Import Package -> Custom Packageの順に選択します。
+1. reward_dfp側のDistフォルダの`GNSAdSDKDfpUnityPlugin-X.X.X.unitypackage`ファイルを選択します。
+1. 以下ファイルのチェックボックスがオンになっていることを確認して、`Import` をクリックします。
+
+
+    * PlayServicesResolver
+        * Editor
+            * GNDependencies.xml
+    * Plugins
+        * Android
+            * AndroidManifest.xml
+            * GNSExtendsDfpUnityPlayerActivity.jar
+            * mainTemplate.gradle
 
 ## 3. Plugin APIを使用し、動画リワード広告のイベントを登録
 以下は、動画リワード広告を作成してイベントを登録するために必要なコードです。
@@ -56,7 +69,6 @@ void RegistRewardVideoAdEventHandler()
 public void HandleRewardBasedVideoLoaded(object sender, EventArgs args)
 {
     MonoBehaviour.print("HandleRewardBasedVideoLoaded event received");
-
 }
 public void HandleRewardBasedVideoFailedToLoad(object sender, AdFailedToLoadEventArgs args)
 {
@@ -117,6 +129,7 @@ public class AdFailedToLoadEventArgs : EventArgs
 
 ## 4. 動画リワード広告のロード
 以下は、動画リワード広告のロードに必要なコードです。
+
 ```
 using GNSAdSDK.Api;
 
@@ -144,6 +157,7 @@ void LoadRewardVideoAd()
 
 ## 5. 動画リワード広告の表示
 以下は、動画リワード広告の表示に必要なコードです。動画のロードが完了されると`ShowAd()`の呼び出しが可能となります。
+
 ```
 using GNSAdSDK.Api;
 
@@ -165,7 +179,7 @@ void ShowRewardVideoAd()
 
 広告表示後、事前に次の広告をロードしたい場合の注意点
 
-報酬付与イベント(HandleRewardBasedVideoRewarded)内ではなく、広告クローズイベント(HandleRewardBasedVideoClosed)内へrewardBasedVideo.LoadAd(request, adUnitId);を実装してください。
+報酬付与イベント`HandleRewardBasedVideoRewarded`内ではなく、広告クローズイベント`HandleRewardBasedVideoClosed`内へ`rewardBasedVideo.LoadAd(request, adUnitId);`を実装してください。
 
 
 ## 7. テストデバイスID設定方法

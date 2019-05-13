@@ -1,6 +1,6 @@
 ## Main functions
-* Display of DFP video reward advertisement
-* Call back support from DFP video reward advertisement
+* Mediation display of RewardVideo ad for Geniee SDK from DFP RewardVideo advertisement
+* Geniee SDK displayed from DFP RewardVideo advertisement Callback support for RewardVideo advertisement
 
 ## System operating environment
 

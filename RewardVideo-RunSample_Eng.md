@@ -38,6 +38,8 @@ Please refer to the following.
 
 [Package Build Procedure] (BuildPackage.md)
 
+* When you check the sample of the xcode project built for iOS, please contact the sales representative.
+
 ## 6. Operation check
 
 When confirming the operation, please check in the following environment. (* Operation check can not be performed on Unity's Game view.)
@@ -55,17 +57,10 @@ When confirming the operation, please check in the following environment. (* Ope
 ### button
 
 | Name | Uses |
-|: - |: - |
-| Set ID 1 | Set ID 1 |
-| Set ID 2 | Set ID 2 |
-| Set InValid ID | Set invalid ID |
-Load | Load Rewards Videos |
-| IsLoaded? | Confirm whether the reward video has been loaded |
+|:-- |:-- |
+| Load | Load Rewards Videos |
 | Show | Play Rewards Videos |
-| AddEventHandler | Set callback event handler |
-| RemoveEventHandler | Delete callback event handler |
 | Next Scene | Move to Sub scene or Sample scene |
-| Exit | Exit the application |
 
 ### Operation example
 

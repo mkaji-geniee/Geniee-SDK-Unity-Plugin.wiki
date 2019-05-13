@@ -1,16 +1,28 @@
 # Plugin Installation Procedure
 I will explain the procedure for installing Plugin to Unity.
 
+1. Import Google Mobile Ads Unity plugin into Unity project
 1. Import GNSAdSDKUnityPlugin-X.X.X to Unity project
 1. Register events for video reward advertisement using Plugin API
 1. Add discard processing
 1. Load video reward advertisement
 1. Display of video reward advertisement
 
-## 1. Import GNSAdSDKUnityPlugin-X.X.X to Unity project
-[[Import of RewardVideo advertisement SDK Unity Plugin|RewardVideo-PluginImport_Eng]]
+## 1. Import the Google Mobile Ads Unity plugin into the Unity project
+1. Download the Mobile Ads Unity plugin from [https://developers.google.com/admob/unity/start](https://developers.google.com/admob/unity/start).
+1. Open the Unity project that incorporates the plugin.
+1. Select Assets -> Import Package -> Custom Package from the menu bar.
+1. Select the downloaded 'GoogleMobileAdsPlugin.unitypackage` file.
+1. Make sure all files' checkboxes are checked and click `Import`.
 
-## 2. Using the Plugin API, register events for video reward advertisement
+## 2. Import GNSAdSDKUnityPlugin-X.X.X to Unity project
+1. Open the Unity project that incorporates the plugin.
+2. Refer to [https://github.com/googlesamples/unity-jar-resolver] (http://github.com/googlesamples/unity-jar-resolver) and introduce `PlayServicesResolver`.
+1. Select Assets -> Import Package -> Custom Package from the menu bar.
+1. Select the `GNSAdSDKUnityPlugin-X.X.X.unitypackage` file in the Dist folder.
+1. Make sure all files' checkboxes are checked and click `Import`.
+
+## 3. Using the Plugin API, register events for video reward advertisement
 The code below is necessary to create a video reward advertisement and register an event.
 When registering an event, please complete the registration process before loading the movie.
 
@@ -81,7 +93,7 @@ public class VideoRewardFailedData: EventArgs
 }
 ```
 
-## 3. Add destruction processing
+## 4. Add destruction processing
 For Android In order to perform discard processing at OnDestroy, please set the Application.Quit callback as follows.
 * It is not mandatory when creating only iOS.
 
@@ -95,7 +107,7 @@ void OnApplicationQuit() {
 }
 ```
 
-## 4. Load video reward advertisement
+## 5. Load video reward advertisement
 Below is the code necessary for loading video reward ads.
 
 ```
@@ -122,7 +134,7 @@ private void LoadRewardVideoAd ()
 * If you want to show another movie after the completion of playback of one movie, you need to load again.
 
 
-## 5. Display video reward advertisement
+## 6. Display video reward advertisement
 The code below is necessary for displaying video reward advertisement. After loading the movie, you can call `ShowAd ()`.
 
 ```
@@ -143,7 +155,7 @@ private void ShowRewardVideoAd()
 ```
 
 
-## 6. About pre-call advertisement
+## 7. About pre-call advertisement
 
 Points to note when you want to load the next ad before showing advertisement
 
